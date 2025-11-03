@@ -9,5 +9,7 @@ return {
   "AstroNvim/astrocommunity",
   { import = "astrocommunity.colorscheme.catppuccin" },
   { import = "astrocommunity.colorscheme.dracula-nvim" },
+  { import = "astrocommunity.pack.prettier" },
+  { import = "astrocommunity.pack.eslint" },
   -- import/override with your plugins folder
 }
